@@ -1,23 +1,70 @@
-# Getting Started with Create React App
+# Apple-Inspired Website 🍎
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A beautiful, modern web application inspired by Apple's design philosophy, featuring glass morphism effects, gradient backgrounds, and smooth animations.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+### 🔗 URL Shortener
+- Transform long URLs into clean, shareable links
+- Copy shortened URLs to clipboard with one click
+- Powered by RapidAPI URL Shortener Service
 
-### `npm start`
+### 🌤️ Weather Information
+- Real-time weather data for any city worldwide
+- Location-based weather using GPS
+- Beautiful weather icons and detailed information
+- Powered by OpenWeather API
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🎬 Movie Database
+- Discover latest movies with ratings and reviews
+- Search functionality for finding specific movies
+- Detailed movie information including genres, runtime, and summaries
+- Powered by Movie Database API
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 📱 Responsive Design
+- Apple-inspired glass morphism design
+- Gradient blur backgrounds
+- Smooth animations using Framer Motion
+- Mobile-friendly responsive layout
 
-### `npm test`
+## 🛠️ Technologies Used
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **React.js** - Frontend framework
+- **Framer Motion** - Smooth animations and transitions
+- **CSS3** - Glass morphism effects and gradients
+- **OpenWeather API** - Weather data
+- **RapidAPI Services** - URL shortening and movie data
+- **Axios** - HTTP client for API calls
+
+## 🎨 Design Principles
+
+This website follows Apple's design principles:
+
+- **Minimalism**: Clean and uncluttered layout with ample white space
+- **Clean Layouts**: Organized and easy to navigate with clear information hierarchy
+- **Contemporary Style**: Modern and sleek design elements
+- **Product-Centric**: Emphasis on showcasing features with high-quality presentation
+- **Strong Typography**: Apple system fonts for optimal readability
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v14 or later)
+- npm or yarn
+
+### Installation & Running
+
+1. Navigate to the project directory:
+```bash
+cd apple-inspired-website
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
 
 ### `npm run build`
 

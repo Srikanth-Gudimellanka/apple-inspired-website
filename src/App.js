@@ -1,23 +1,27 @@
-import logo from './logo.svg';
+import React, { useState } from 'react';
 import './App.css';
+import Header from './components/Header';
+import Hero from './components/Hero';
+import UrlShortener from './components/UrlShortener';
+import Weather from './components/Weather';
+import Movies from './components/Movies';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
 
 function App() {
+  const [activeSection, setActiveSection] = useState('home');
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header activeSection={activeSection} setActiveSection={setActiveSection} />
+      <main>
+        {activeSection === 'home' && <Hero setActiveSection={setActiveSection} />}
+        {activeSection === 'urlshortener' && <UrlShortener />}
+        {activeSection === 'weather' && <Weather />}
+        {activeSection === 'movies' && <Movies />}
+        {activeSection === 'contact' && <Contact />}
+      </main>
+      <Footer />
     </div>
   );
 }
