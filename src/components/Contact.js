@@ -30,9 +30,24 @@ const Contact = () => {
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                fontSize: '2rem'
+                overflow: 'hidden',
+                position: 'relative'
               }}>
-                👨‍💻
+                <img 
+                  src="/Profile_Iron_Man.jpg" 
+                  alt="Srikanth Profile" 
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                    borderRadius: '50%'
+                  }}
+                  onError={(e) => {
+                    // Fallback to emoji if image fails to load
+                    e.target.style.display = 'none';
+                    e.target.parentElement.innerHTML = '<span style="font-size: 2rem;">👨‍💻</span>';
+                  }}
+                />
               </div>
               
               <h2 style={{ color: 'white', marginBottom: '0.5rem', fontSize: '2rem' }}>

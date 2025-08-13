@@ -102,7 +102,39 @@ body::before {
   color: white;
   text-decoration: none;
   letter-spacing: -0.02em;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Glossy Srikanth logo */
+.glossy-logo {
+  position: relative;
+  background: transparent !important;
+  padding: 0;
+  margin: 0;
+}
+
+.logo-text {
+  display: inline-block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: -0.02em;
+  color: transparent;
+  background: linear-gradient(135deg, 
+    #ffffff 0%,
+    #e8e8e8 30%,
+    #ffffff 50%,
+    #f5f5f5 70%,
+    #ffffff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: transform 0.3s ease;
+}
+
+.glossy-logo:hover .logo-text {
+  transform: scale(1.05);
 }
 
 .nav-links {

@@ -13,11 +13,11 @@ const Header = ({ activeSection, setActiveSection }) => {
     <header className="header">
       <nav className="nav">
         <button 
-          className="logo" 
+          className="logo glossy-logo" 
           onClick={() => setActiveSection('home')}
           style={{ background: 'none', border: 'none', cursor: 'pointer' }}
         >
-          AppleWeb
+          <span className="logo-text">Srikanth</span>
         </button>
         <ul className="nav-links">
           {menuItems.map((item) => (
