@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/apple-inspired-website/static/css/main.a8b99323.css",
+    "main.js": "/apple-inspired-website/static/js/main.aa5cbd55.js",
+    "static/media/wallpaper.jpg": "/apple-inspired-website/static/media/wallpaper.8c1b080ca226ff40c548.jpg",
+    "index.html": "/apple-inspired-website/index.html",
+    "main.a8b99323.css.map": "/apple-inspired-website/static/css/main.a8b99323.css.map",
+    "main.aa5cbd55.js.map": "/apple-inspired-website/static/js/main.aa5cbd55.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a8b99323.css",
+    "static/js/main.aa5cbd55.js"
+  ]
+}
